@@ -6,6 +6,25 @@ A React Native (Expo) app that listens in the background and nudges you when *yo
 
 Sound is classified **on the device** and is never recorded, saved or uploaded.
 
+## Screenshots
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/screenshots/home.png" width="200" alt="Home screen while listening, with sound level, meeting mode and daily goal"><br>Home</td>
+    <td align="center"><img src="docs/screenshots/stats.png" width="200" alt="Stats screen with alerts per day and per hour"><br>Stats</td>
+    <td align="center"><img src="docs/screenshots/history.png" width="200" alt="History screen with sound filters and Not me buttons"><br>History</td>
+    <td align="center"><img src="docs/screenshots/detection.png" width="200" alt="Detection settings with a toggle for each sound and sensitivity sliders"><br>Detection</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/alarm.png" width="200" alt="Alarm settings with sound, vibration and escalation options"><br>Alarm</td>
+    <td align="center"><img src="docs/screenshots/onboarding.png" width="200" alt="Welcome screen explaining that sound stays on the phone"><br>Onboarding</td>
+    <td align="center"><img src="docs/screenshots/home-dark.png" width="200" alt="Home screen in dark mode"><br>Dark mode</td>
+    <td align="center"><img src="docs/screenshots/home-fa.png" width="200" alt="Home screen in Persian with right-to-left layout"><br>Persian (RTL)</td>
+  </tr>
+</table>
+
+Taken on the iOS simulator with sample data.
+
 ## How it works
 
 ```
