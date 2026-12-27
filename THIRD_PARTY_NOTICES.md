@@ -1,0 +1,35 @@
+# Third-party notices
+
+Noise Alarm itself is under the [MIT License](LICENSE). It includes the following work by others.
+
+## YAMNet
+
+`modules/noise-detector/android/src/main/assets/yamnet.tflite` is Google's YAMNet audio classification model, as distributed for [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/audio/audio_classifier). It is under the Apache License 2.0; see [LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt).
+
+## Expo project template
+
+The project was started from Expo's app template, which is under this license:
+
+```
+The MIT License (MIT)
+
+Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```

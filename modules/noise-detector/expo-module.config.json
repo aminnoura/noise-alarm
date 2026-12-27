@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["NoiseDetectorModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.noisedetector.NoiseDetectorModule"]
+  }
+}

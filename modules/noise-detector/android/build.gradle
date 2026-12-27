@@ -1,0 +1,29 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'expo.modules.noisedetector'
+version = '0.1.0'
+
+android {
+  namespace "expo.modules.noisedetector"
+  defaultConfig {
+    versionCode 1
+    versionName "0.1.0"
+  }
+  lintOptions {
+    abortOnError false
+  }
+  androidResources {
+    noCompress 'tflite'
+  }
+}
+
+dependencies {
+  implementation "androidx.core:core-ktx:1.13.1"
+  // On-device sound classification with YAMNet (assets/yamnet.tflite).
+  // Pinned to 0.10.x: 1.x runs the model through LiteRT CompiledModel, where
+  // YAMNet's RFFT2D op fails to invoke ("fft_length_data[0] == 0").
+  implementation "com.google.mediapipe:tasks-audio:0.10.35"
+}
